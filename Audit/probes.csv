@@ -1,0 +1,17 @@
+id,shape,motion,hidden,future,permutation
+0,Square Prism,object,0.0,0.0,0.0
+0,Square Prism,camera,0.0,0.0,0.0
+1,Hollow Square Prism,object,0.0,0.0,0.0
+1,Hollow Square Prism,camera,0.0,0.0,0.0
+2,Cylinder,object,0.0,0.0,0.0
+2,Cylinder,camera,0.0,0.0,0.0
+3,Hollow Cylinder,object,0.0,0.0,0.0
+3,Hollow Cylinder,camera,0.0,0.0,0.0
+4,Rounded Box,object,0.0,0.0,0.0
+4,Rounded Box,camera,0.0,0.0,0.0
+5,Square Torus,object,0.0,0.0,0.0
+5,Square Torus,camera,0.0,0.0,0.0
+6,Spheroid,object,0.0,0.0,0.0
+6,Spheroid,camera,0.0,0.0,0.0
+7,Circular Torus,object,0.0,0.0,0.0
+7,Circular Torus,camera,0.0,0.0,0.0

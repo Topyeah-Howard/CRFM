@@ -1,0 +1,13 @@
+train.py: OK
+weights/E01.pt: OK
+weights/E02.pt: OK
+weights/E03.pt: OK
+weights/E04.pt: OK
+weights/E05.pt: OK
+weights/E06.pt: OK
+weights/E07.pt: OK
+weights/E08.pt: OK
+weights/E09.pt: OK
+weights/E10.pt: OK
+network.py: OK
+observe.py: OK

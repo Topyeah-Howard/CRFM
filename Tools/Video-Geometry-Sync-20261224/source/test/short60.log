@@ -1,0 +1,8 @@
+Socket creation blocked
+Silueta + Stage03 + DexiNed | full stream
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+read 12 tracks 1
+frames 12 owners 1 E10 parts 1
+{"video_frames": 12, "owners": 1, "eligible_frames_by_owner": 11, "native_frames_by_owner": 0, "outline_points": 432, "structure_points": 1680, "longest_track": 11}
+Socket creation blocked
+{"file": "owner-0001-part-0001.npz", "uv": [11, 576, 2], "visible": [11, 576], "visible_samples": 2112, "passed": true}

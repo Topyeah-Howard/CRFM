@@ -1,0 +1,12 @@
+{
+  "frames": 720,
+  "history_frames": 576,
+  "output_frames": 144,
+  "source_records": 151651,
+  "linked_records": 50343,
+  "history_points": 2201,
+  "history_faces": 4280,
+  "xyz_sha256": "6b1d5bac4e50616dda97c82e330f1a027e8fc1d4a55f270ca4c43381fdd9c143",
+  "obs_sha256": "5f8a2bd54dedbd621956252292668d897474bdb515680236eeabf23e17d9d3d5",
+  "source_coordinates_unchanged": true
+}

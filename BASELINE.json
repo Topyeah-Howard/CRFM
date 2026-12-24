@@ -1,0 +1,21 @@
+{
+  "project": "CRFM",
+  "project_name": "Conditional Response Function Model",
+  "substructure": "CR-Loop",
+  "baseline": "CR-Loop-Six-E10-20261224",
+  "date": "2026-12-24",
+  "checkpoint": "Baselines/CR-Loop-Six-E10-20261224/six/weights/E10.pt",
+  "sha256": "3432b1fa2ace2998ef1719638638653e9d604a2b110f82393d7a9ca193de7a1c",
+  "epoch": 10,
+  "entrypoint": "Baselines/CR-Loop-Six-E10-20261224/six/network.py",
+  "function": "predict",
+  "evaluation": {
+    "fps": 60,
+    "frames": 120,
+    "k": 8
+  },
+  "previous_experiment_checkpoint": "Baselines/CR-Loop-Six-E10-20261224/six/baseline.pt",
+  "previous_repository_head": "6f10a50b2e30db6ccc959f0bb091ea99043803fd",
+  "changes": "Baselines/CR-Loop-Six-E10-20261224/CHANGELOG.md",
+  "checksums": "Baselines/CR-Loop-Six-E10-20261224/SHA256SUMS"
+}

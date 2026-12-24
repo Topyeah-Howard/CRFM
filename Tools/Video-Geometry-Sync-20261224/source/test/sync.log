@@ -1,0 +1,9 @@
+sample owner-0001-part-0001.npz 249 47722 249
+sample20 owner-0002-part-0001.npz 9 906 9
+sample20 owner-0001-part-0001.npz 9 1175 9
+shorttest owner-0001-part-0001.npz 11 1927 11
+correctly rejected frame
+correctly rejected seconds
+correctly rejected structure
+correctly rejected visible
+gap test passed
