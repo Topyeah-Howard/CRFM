@@ -1,8 +1,10 @@
 # CRFM · Conditional Response Function Model
 
+**[Foundational Paper: *AI Engineering Practice Methodology*](https://github.com/Topyeah-Howard/multidimensional-vectorized-ai-exploration/blob/main/docs/AI%20Engineering%20Practice%20Methodology.md)** · **[CR-Loop Technical Monograph (PDF)](Baselines/CR-Loop-Six-E10-20261224/CR-Loop-Paper.pdf)** · **[60s Satellite Benchmark & Interactive Demo](Satellite_E10_60s_Test/README_Test_Data_and_3D_Reconstruction_Report.md)**
+
 ## Preface & Theoretical Foundation
 
-This project is built upon the author's foundational paper, **[AI Engineering Practice Methodology](https://github.com/Topyeah-Howard/multidimensional-vectorized-ai-exploration/blob/main/docs/AI%20Engineering%20Practice%20Methodology.md)** (`source: https://github.com/Topyeah-Howard/multidimensional-vectorized-ai-exploration/blob/main/docs/AI%20Engineering%20Practice%20Methodology.md`). It is designed to test whether a computer can acquire the governing regularities of natural phenomena purely through observation—just as humans do—and apply those regularities directly without relying on explicit mathematical derivations or analytical physics calculations.
+This project is built upon the author's foundational paper, **[AI Engineering Practice Methodology](https://github.com/Topyeah-Howard/multidimensional-vectorized-ai-exploration/blob/main/docs/AI%20Engineering%20Practice%20Methodology.md)**. It is designed to test whether a computer can acquire the governing regularities of natural phenomena purely through observation—just as humans do—and apply those regularities directly without relying on explicit mathematical derivations or analytical physics calculations.
 
 Using an LLM-inspired discrete vectorized computation paradigm, the project enables a computer to accumulate empirical regularities from observations while continually testing and calibrating its internal experience against observational comparisons to form structured **cognition**. Once this cognition is established, the model can extrapolate to broader observation scenarios of the same class without requiring extensive additional observational retraining. From the computer's perspective, the sole input is 2D observation data (or video streams), from which it extracts an object's spatial motion characteristics and 3D structural properties.
 
@@ -16,7 +18,7 @@ By combining learned observational priors with multi-view temporal evidence, spa
 
 ## Core Technical Solution, Architecture & Operational Logic
 
-Full mathematical formulations, controlled ablations, and system boundary analyses are documented in the companion technical monograph: **[CR-Loop Technical Paper (`CR-Loop-Paper.pdf`)](Baselines/CR-Loop-Six-E10-20261224/CR-Loop-Paper.pdf)**.
+Full mathematical formulations, controlled ablations, and system boundary analyses are documented in the companion technical monograph: **[CR-Loop Technical Monograph (PDF)](Baselines/CR-Loop-Six-E10-20261224/CR-Loop-Paper.pdf)**.
 
 ### 1. What Technologies Are Used?
 
