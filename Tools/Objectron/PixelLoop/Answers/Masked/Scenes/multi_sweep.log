@@ -1,0 +1,4 @@
+121 samples at 1 Hz: object MAE, background MAE, cross-shadow point count
+mean [6.07514449 4.77151532 2.41322314]
+min [3.19949673 2.77116586 0.        ]
+max [10.47147137  8.19667766 73.        ]
