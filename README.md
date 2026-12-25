@@ -1,6 +1,7 @@
 <div align="center">
 
 # CRFM · Conditional Response Function Model
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 
 **Ultra-Lightweight Physical AI for Observation-Driven 3D Structure & Motion**
 
@@ -226,3 +227,14 @@ sha256sum -c SHA256SUMS
 # 5. Full from-scratch reproduction in an isolated copy (seed = 317)
 cp -R Baselines/CR-Loop-Six-E10-20261224 /tmp/crfm-repro && (cd /tmp/crfm-repro && bash reproduce.sh)
 ```
+## License & Commercial Use
+
+This project is dual-licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** and a **Commercial License**:
+
+- **Open-Source / Academic / Personal Use (AGPL-3.0):**
+  You are free to use, modify, and redistribute the code and pre-trained weights under the terms of the [GNU AGPL v3.0](LICENSE). Under AGPL-3.0, any derivative work—including software deployed over a network or offered as a cloud/API service—must also be released under AGPL-3.0 with full source code disclosure.
+
+- **Commercial / Closed-Source Use (Commercial License Required):**
+  If you wish to integrate CRFM (code, architecture weights, or tooling) into a **closed-source commercial product, proprietary hardware/embedded device, or commercial cloud service** without complying with AGPL-3.0's copyleft source-disclosure requirements, you must obtain a separate **Commercial License** from the author prior to commercial deployment.
+
+For commercial licensing inquiries, please contact the author via GitHub: [Topyeah-Howard](https://github.com/Topyeah-Howard).
