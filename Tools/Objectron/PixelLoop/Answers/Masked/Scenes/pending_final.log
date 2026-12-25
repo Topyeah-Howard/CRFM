@@ -1,0 +1,21 @@
+47 done
+28 done
+39 done
+new31 done
+new4 done
+new12 done
+initial confirmed pending unknown 116 305 134
+mode accepted correct precision falseAccept collateralEvents losses wrongAmongLost
+base 116 103 0.8879 33 0 0 0
+time50 118 105 0.8898 33 0 0 0
+promotion by delay [(10, 2, 2), (15, 0, 0), (30, 0, 0)]
+instant same budget 2 1
+instant50 116 103 0.8879 33 0 0 0
+time40 127 113 0.8898 35 0 0 0
+promotion by delay [(10, 11, 10), (15, 0, 0), (30, 0, 0)]
+instant same budget 11 8
+instant40 155 130 0.8387 47 0 0 0
+time30 138 123 0.8913 44 0 0 0
+promotion by delay [(10, 22, 20), (15, 0, 0), (30, 0, 0)]
+instant same budget 22 15
+instant30 203 167 0.8227 68 0 0 0
