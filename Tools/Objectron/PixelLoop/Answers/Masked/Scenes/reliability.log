@@ -1,0 +1,12 @@
+47 done
+28 done
+39 done
+new31 done
+new4 done
+new12 done
+threshold accepted correct precision longCorrect falseAccept collateralEvents lost wrongAmongLost exposed
+0.1 410 267 0.6512 9 304 1 1 0 1060
+0.25 232 183 0.7888 6 94 0 0 0 675
+0.5 116 103 0.8879 3 33 0 0 0 374
+0.75 59 56 0.9492 1 7 0 0 0 185
+0.9 27 27 1.0 1 3 0 0 0 84
