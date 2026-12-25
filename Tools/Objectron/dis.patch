@@ -1,0 +1,38 @@
+--- a/observe/ROI/observe.py
++++ b/observe/ROI/observe.py
+@@ -7,14 +7,34 @@
+  keep[0]=False
+  return keep[ids]
+ 
++import os
++from functools import lru_cache
+ from stage03 import extract03
+ def outline(a):
+  return a & ~cv.erode(a.astype('u1'),np.ones((3,3),'u1')).astype(bool)
++@lru_cache(maxsize=1)
++def _dis():
++ return cv.DISOpticalFlow_create(cv.DISOPTICAL_FLOW_PRESET_MEDIUM)
++
++def backward_flow(now,prev):
++ mode=os.environ.get("CRFM_FLOW","farneback")
++ if mode=="farneback":
++  return cv.calcOpticalFlowFarneback(now,prev,None,.5,3,15,3,5,1.2,0)
++ if mode!="dis-medium":raise ValueError("Unknown CRFM_FLOW")
++ h,w=now.shape
++ scale=min(1.,640/max(h,w))
++ if scale==1:return _dis().calc(now,prev,None)
++ sw,sh=max(32,round(w*scale)),max(32,round(h*scale))
++ a,b=[cv.resize(x,(sw,sh),interpolation=cv.INTER_AREA) for x in (now,prev)]
++ flow=cv.resize(_dis().calc(a,b,None),(w,h))
++ flow *= np.float32([w/sw,h/sh])
++ return flow
++
+ def motion(prev,now,fg):
+  out=np.zeros_like(fg)
+  if prev is None or not fg.any() or fg.all() or np.array_equal(prev,now):return out
+  gray=lambda x:cv.cvtColor(x,cv.COLOR_BGR2GRAY)
+- flow=cv.calcOpticalFlowFarneback(gray(now),gray(prev),None,.5,3,15,3,5,1.2,0)
++ flow=backward_flow(gray(now),gray(prev))
+  xy=np.indices(fg.shape)[::-1].transpose(1,2,0).astype('f').copy()
+  p=xy[~fg];q=(xy+flow)[~fg]
+  if len(p)<3:return out
