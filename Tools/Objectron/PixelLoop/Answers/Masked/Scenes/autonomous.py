@@ -1,6 +1,6 @@
 """Independent image tracks. Query coordinates are used only in readout."""
 from calibrate import names,np
-from evaluate import cv,pairs
+from evaluate import cv
 from scipy.spatial import cKDTree
 cv.setNumThreads(1)
 
@@ -10,7 +10,7 @@ def patches(im,p):
     mean=a.mean(1)
     return (a-mean[:,None])/(a.std(1)[:,None]+2),mean
 
-def frames(root):
+def frames(root,lk=cv.calcOpticalFlowPyrLK):
     cap=cv.VideoCapture(root+'.MOV')
     cap.set(cv.CAP_PROP_ORIENTATION_AUTO,0)
     p=np.empty((0,2),'f')
@@ -23,8 +23,8 @@ def frames(root):
         size=(640,round(H*640/W))
         im=cv.resize(cv.cvtColor(f,cv.COLOR_BGR2GRAY),size,interpolation=cv.INTER_AREA)
         if len(p):
-            q,s,_=cv.calcOpticalFlowPyrLK(prev,im,p,None,maxLevel=3)
-            back,r,_=cv.calcOpticalFlowPyrLK(im,prev,q,None,maxLevel=3)
+            q,s,_=lk(prev,im,p,None,maxLevel=3)
+            back,r,_=lk(im,prev,q,None,maxLevel=3)
             fb=np.linalg.norm(back-p,axis=1)
             good=((q>=5)&(q<np.array(size)-5)).all(1)&(fb<1)&(s.ravel()*r.ravel()>0)
             p=q[good]
@@ -58,7 +58,7 @@ def frames(root):
         i+=1
     cap.release()
 
-if __name__=='__main__':
+def extract(suffix,lk=cv.calcOpticalFlowPyrLK):
     from history import ids
     from evaluate import ARFrame,project
     for name in names:
@@ -70,7 +70,7 @@ if __name__=='__main__':
             while size:=file.read(4):
                 geo.append(ARFrame.FromString(file.read(int.from_bytes(size,'little'))))
         rows=[]
-        for i,p,h,scale in frames(root):
+        for i,p,h,scale in frames(root,lk):
             if i not in times: continue
             old,now=geo[i-1:i+1]
             known=set(old.raw_feature_points.identifier)
@@ -84,5 +84,6 @@ if __name__=='__main__':
             rows.append(np.vstack([h,np.zeros(5)])[j])
         out=np.vstack(rows)
         assert len(out)==len(data)
-        np.save(name+'-visual',out)
+        np.save(name+suffix,out)
         print(name,len(out),sum(out[:,0]>0),sum(out[:,0]>=30),out[:,0].max(),flush=True)
+if __name__=='__main__': extract('-visual')
