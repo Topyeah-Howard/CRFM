@@ -1,9 +1,0 @@
-gate 1 20 3.25050868806216 0.3096725888608467
-gate 2 20 3.708347636997515 0.07608843801246712
-gate 3 20 4.357393484032088 0.062064321659571764
-objects 12288 base/direct, corrected/direct, full, no cross shadow, no bounce, no bloom [2.573 2.845 3.065 3.882 3.797 3.256]
-background 6144 base/direct, corrected/direct, full, no cross shadow, no bounce, no bloom [2.278 2.481 2.691 3.453 3.063 2.932]
-overlap front 1723 base/direct, corrected/direct, full, no cross shadow, no bounce, no bloom [2.657 2.854 3.148 3.151 3.6   3.389]
-cross shadow 552 base/direct, corrected/direct, full, no cross shadow, no bounce, no bloom [ 3.281  3.48   2.956 21.065  4.887  3.009]
-bloom 9441 base/direct, corrected/direct, full, no cross shadow, no bounce, no bloom [2.587 2.685 3.138 3.384 3.857 3.54 ]
-object full p95 8.915802163847852

@@ -1,6 +1,0 @@
-shadow none val gain -1.1421 test MAE before after 1.3773 1.3773
-reflection none val gain 0.0013 test MAE before after 2.9986 2.9986
-halo none val gain 0.0157 test MAE before after 2.2676 2.2676
-gloss none val gain -0.1599 test MAE before after 0.865 0.865
-shadow+reflection+halo none val gain -0.5934 test MAE before after 5.7976 5.7976
-complete none val gain -0.0 test MAE before after 0.0 0.0

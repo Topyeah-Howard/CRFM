@@ -1,7 +1,0 @@
-clean choice [1 1 1] gain [-0. -0. -0.] MAE [0. 0.] final [0. 0. 0.]
-noise choice [2 2 2] gain [-0.001  0.001 -0.003] MAE [0.5875 0.5875] final [0.4645 0.7981 0.4998]
-wrong choice [2 2 2] gain [-0.137 -0.125 -0.18 ] MAE [4.3171 4.3171] final [4.2094 4.2958 4.4461]
-extra choice [1 1 1] gain [-0.  0.  0.] MAE [0. 0.] final [0. 0. 0.]
-noise wrong extra choice [2 2 2] gain [-0.118 -0.113 -0.163] MAE [4.2075 4.2075] final [4.2222 3.879  4.5214]
-curve choice [2 2 2] gain [1.462 1.462 1.462] MAE [6.8666 5.9078] final [5.9078 5.9078 5.9078]
-curve noise wrong extra choice [2 2 2] gain [0.732 0.768 0.73 ] MAE [6.9387 7.8896] final [7.4861 8.3631 7.8196]
